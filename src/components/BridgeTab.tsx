@@ -330,7 +330,7 @@ export default function BridgeTab() {
               {extraction.session.turns.length} canonical turns
             </span>
             <span className="badge badge--mono">
-              Agent line share: {Math.round(extraction.session.agentLineShare * 100)}%
+              Agent line share: {Math.round(extraction.session.agentLineShare)}%
             </span>
             <span className="badge badge--mono">
               Retry loops: {extraction.session.retryLoops}

@@ -26,6 +26,14 @@ const SUITE_ORDER: EvalSuiteId[] = [
   'live-ambition-regressions',
 ];
 
+const SUITE_SHORT_LABELS: Record<EvalSuiteId, string> = {
+  'hard-negative-retrieval': 'RETRIEVAL',
+  'fail-closed-citations': 'CITATIONS',
+  'productive-friction': 'FRICTION',
+  'pii-and-boundary': 'PII SAFETY',
+  'live-ambition-regressions': 'LIVE AUDIT',
+};
+
 const SUITE_LABELS: Record<EvalSuiteId, string> = {
   'hard-negative-retrieval': 'Hard-Negative Retrieval',
   'fail-closed-citations': 'Fail-Closed Citations',
@@ -159,7 +167,7 @@ export default function EvalsTab({ evalSummary }: EvalsTabProps) {
                     }}
                     title={suiteId}
                   >
-                    {suiteId.split('-')[0].toUpperCase()}
+                    {SUITE_SHORT_LABELS[suiteId]}
                   </div>
                   <div className="mono" style={{ fontSize: 13, fontWeight: 600, color: 'var(--accent-forest)' }}>
                     {bucket.passed}/{bucket.total}

@@ -305,9 +305,16 @@ export default function HarnessTab() {
                     <div className="stat-value">{(fixedFloor / 1024).toFixed(1)} KB</div>
                   </div>
                   <div>
-                    <div className="stat-label">Headroom</div>
-                    <div className="stat-value" style={{ color: 'var(--accent-forest)' }}>
-                      {(estHeadroom / 1024).toFixed(1)} KB
+                    <div className="stat-label">{estHeadroom < 0 ? 'Budget Delta' : 'Headroom'}</div>
+                    <div
+                      className="stat-value"
+                      style={{
+                        color: estHeadroom < 0 ? 'var(--accent-vermilion)' : 'var(--accent-forest)',
+                      }}
+                    >
+                      {estHeadroom < 0
+                        ? `Over (${(estHeadroom / 1024).toFixed(1)} KB)`
+                        : `${(estHeadroom / 1024).toFixed(1)} KB`}
                     </div>
                   </div>
                 </div>
