@@ -23,6 +23,6 @@ const V = `${base}/api/auth/google/login`;
 
 ## Waymond Harness Lab
 
-A prototype with this name used to be in this repository. It ran on made up sample sessions and couldn't read real ones, so it was taken down. It is being rebuilt to open real session files.
+A prototype with this name used to be in this repository. It ran on made up sample sessions and couldn't read real ones, so it was taken down. I plan to rebuild it so it opens real session files.
 
 Not affiliated with Ambition.
